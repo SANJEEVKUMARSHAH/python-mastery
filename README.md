@@ -1,8 +1,8 @@
 # 🐍 Python Mastery
 
-Welcome to **Python Mastery** — my personal learning repository documenting my journey of mastering Python programming, from fundamentals to advanced concepts.
+Welcome to **Python Mastery** — my personal learning repository documenting my journey of mastering Python programming, from fundamentals to more advanced concepts.
 
-This repository contains structured notes, practical code examples, coding exercises, and problem-solving practice developed through consistent learning and hands-on implementation.
+This repository contains structured notes, practical code examples, demonstrations, and programming exercises developed through consistent learning and hands-on practice.
 
 My goal is to strengthen my programming fundamentals, develop logical thinking, and build a solid foundation for **Data Structures and Algorithms (DSA), Software Development, and Artificial Intelligence.**
 
@@ -21,44 +21,61 @@ My goal is to strengthen my programming fundamentals, develop logical thinking, 
 - Naming Conventions
 - Type Conversion and Type Casting
 
-### 2. Python Operators
-- Arithmetic Operators
-- Relational / Comparison Operators
-- Assignment Operators
-- Logical Operators
-- Bitwise Operators
-- Membership Operators
-- Identity Operators
-- Operator Precedence
-
-### 3. Conditional Statements
-- `if` Statement
-- `if-else` Statement
-- `if-elif-else` Statement
+### 2. Conditional Statements, Loops & Functions
+- `if`, `if-else`, and `if-elif-else`
 - Nested Conditional Statements
 - `match-case` Statement
-
-### 4. Loops and Iterations
-- `while` Loop
-- `for` Loop
+- `for` and `while` Loops
 - `range()` Function
 - Nested Loops
-- `break` Statement
-- `continue` Statement
-- `pass` Statement
-- Character Counting
-- Vowel Counting
-
-### 5. Functions
+- `break`, `continue`, and `pass`
 - Function Definition and Function Calling
 - Parameters and Arguments
 - Return Statement
-- Default Arguments
-- Keyword and Positional Arguments
-- Function Reusability
-- Nested Function Calls
+- Default, Positional, and Keyword Arguments
 - Lambda Functions
 - Recursion
+
+### 3. Python Strings
+- Introduction to Strings
+- String Creation and Basic Operations
+- String Length using `len()`
+- String Concatenation
+- String Indexing
+- String Iteration
+- String Immutability
+- String Slicing
+- Positive and Negative Indexing
+- String Formatting
+  - `format()` Method
+  - Positional and Keyword Formatting
+  - f-Strings
+
+### 4. Python Collections
+- Introduction to Python Collections
+- **Lists**
+  - Creating, Accessing, and Modifying Lists
+  - List Indexing and Slicing
+  - List Methods
+  - List Iteration
+- **Tuples**
+  - Creating and Accessing Tuples
+  - Tuple Indexing and Slicing
+  - Tuple Immutability
+  - Tuple Methods
+- **Dictionaries**
+  - Key-Value Pairs
+  - Accessing and Modifying Dictionary Elements
+  - Dictionary Methods
+  - Dictionary Iteration
+- **Sets**
+  - Creating and Accessing Sets
+  - Set Methods
+  - Adding and Removing Elements
+  - Union and Intersection
+  - Other Set Operations
+
+*More topics will be added as I continue learning Python.*
 
 ---
 
@@ -81,13 +98,17 @@ python-mastery/
 │
 ├── basic python/
 │   ├── 01_python_fundamentals.py
-│   └── 02_conditional_statements_loops_functions.py
+│   ├── 02_conditional_statements_loops_functions.py
+│   ├── 03_python_strings.py
+│   └── 04_list_tuples_dictionary_sets.py
 │
 ├── README.md
 └── LICENSE
 ```
 
-*The repository structure will continue to evolve as I explore new Python concepts and develop more practical projects.*
+Each Python file focuses on a particular set of concepts and includes explanations, comments, and practical code examples to make learning easier.
+
+*The repository structure will continue to evolve as I explore new Python concepts and build practical projects.*
 
 ---
 
@@ -124,11 +145,19 @@ cd python-mastery
 code .
 ```
 
-**4. Run a Python file**
+**4. Navigate to the Python files**
 
 ```bash
-python filename.py
+cd "basic python"
 ```
+
+**5. Run a Python file**
+
+```bash
+python 03_python_strings.py
+```
+
+You can replace the filename with any Python file in the repository.
 
 Make sure Python is installed and properly configured on your system.
 
